@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-c8e459998bf45e1706b9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Math",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Math::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Math-Debug-ad0ae2b48e0ac59f5886.json",
+					"name" : "Math",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Math_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Math_autogen-Debug-665e1e85838eb620b54d.json",
+					"name" : "Math_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Math_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Math_autogen_timestamp_deps-Debug-84dd52d1685ba8375608.json",
+					"name" : "Math_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/liudmyla-rybak/Math/build/Desktop-Debug",
+		"source" : "/home/liudmyla-rybak/Math"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

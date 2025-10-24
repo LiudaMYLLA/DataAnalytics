@@ -1,0 +1,17 @@
+#ifndef VARIANCE_H
+#define VARIANCE_H
+
+#include "mathematicalexpectation.h"
+
+#include <vector>
+
+class variance : public Mathematicalexpectation
+{
+protected:
+    double V = 0;
+public:
+    variance();
+    void calculationV(const std::vector<double>& data);
+};
+
+#endif // VARIANCE_H

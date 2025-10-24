@@ -1,0 +1,1 @@
+/usr/bin/g++-13 -DQT_QML_DEBUG -g CMakeFiles/Math.dir/Math_autogen/mocs_compilation.cpp.o CMakeFiles/Math.dir/main.cpp.o CMakeFiles/Math.dir/mathematicalexpectation.cpp.o CMakeFiles/Math.dir/csvreader.cpp.o CMakeFiles/Math.dir/variance.cpp.o CMakeFiles/Math.dir/standarddeviation.cpp.o -o Math  /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2 
