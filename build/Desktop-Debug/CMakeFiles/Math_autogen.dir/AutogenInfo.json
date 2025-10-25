@@ -114,6 +114,18 @@
 	"HEADERS" : 
 	[
 		[
+			"/home/liudmyla-rybak/Math/confidenceintervalme.h",
+			"MU",
+			"EWIEGA46WW/moc_confidenceintervalme.cpp",
+			null
+		],
+		[
+			"/home/liudmyla-rybak/Math/confidenceintervalv.h",
+			"MU",
+			"EWIEGA46WW/moc_confidenceintervalv.cpp",
+			null
+		],
+		[
 			"/home/liudmyla-rybak/Math/csvreader.h",
 			"MU",
 			"EWIEGA46WW/moc_csvreader.cpp",
@@ -194,6 +206,8 @@
 	"SETTINGS_FILE" : "/home/liudmyla-rybak/Math/build/Desktop-Debug/CMakeFiles/Math_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
+		[ "/home/liudmyla-rybak/Math/confidenceintervalme.cpp", "MU", null ],
+		[ "/home/liudmyla-rybak/Math/confidenceintervalv.cpp", "MU", null ],
 		[ "/home/liudmyla-rybak/Math/csvreader.cpp", "MU", null ],
 		[ "/home/liudmyla-rybak/Math/main.cpp", "MU", null ],
 		[ "/home/liudmyla-rybak/Math/mathematicalexpectation.cpp", "MU", null ],

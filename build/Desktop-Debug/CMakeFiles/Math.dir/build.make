@@ -159,6 +159,34 @@ CMakeFiles/Math.dir/standarddeviation.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Math.dir/standarddeviation.cpp.s"
 	/usr/bin/g++-13 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/liudmyla-rybak/Math/standarddeviation.cpp -o CMakeFiles/Math.dir/standarddeviation.cpp.s
 
+CMakeFiles/Math.dir/confidenceintervalme.cpp.o: CMakeFiles/Math.dir/flags.make
+CMakeFiles/Math.dir/confidenceintervalme.cpp.o: /home/liudmyla-rybak/Math/confidenceintervalme.cpp
+CMakeFiles/Math.dir/confidenceintervalme.cpp.o: CMakeFiles/Math.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/liudmyla-rybak/Math/build/Desktop-Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/Math.dir/confidenceintervalme.cpp.o"
+	/usr/bin/g++-13 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Math.dir/confidenceintervalme.cpp.o -MF CMakeFiles/Math.dir/confidenceintervalme.cpp.o.d -o CMakeFiles/Math.dir/confidenceintervalme.cpp.o -c /home/liudmyla-rybak/Math/confidenceintervalme.cpp
+
+CMakeFiles/Math.dir/confidenceintervalme.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Math.dir/confidenceintervalme.cpp.i"
+	/usr/bin/g++-13 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/liudmyla-rybak/Math/confidenceintervalme.cpp > CMakeFiles/Math.dir/confidenceintervalme.cpp.i
+
+CMakeFiles/Math.dir/confidenceintervalme.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Math.dir/confidenceintervalme.cpp.s"
+	/usr/bin/g++-13 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/liudmyla-rybak/Math/confidenceintervalme.cpp -o CMakeFiles/Math.dir/confidenceintervalme.cpp.s
+
+CMakeFiles/Math.dir/confidenceintervalv.cpp.o: CMakeFiles/Math.dir/flags.make
+CMakeFiles/Math.dir/confidenceintervalv.cpp.o: /home/liudmyla-rybak/Math/confidenceintervalv.cpp
+CMakeFiles/Math.dir/confidenceintervalv.cpp.o: CMakeFiles/Math.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/liudmyla-rybak/Math/build/Desktop-Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/Math.dir/confidenceintervalv.cpp.o"
+	/usr/bin/g++-13 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Math.dir/confidenceintervalv.cpp.o -MF CMakeFiles/Math.dir/confidenceintervalv.cpp.o.d -o CMakeFiles/Math.dir/confidenceintervalv.cpp.o -c /home/liudmyla-rybak/Math/confidenceintervalv.cpp
+
+CMakeFiles/Math.dir/confidenceintervalv.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Math.dir/confidenceintervalv.cpp.i"
+	/usr/bin/g++-13 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/liudmyla-rybak/Math/confidenceintervalv.cpp > CMakeFiles/Math.dir/confidenceintervalv.cpp.i
+
+CMakeFiles/Math.dir/confidenceintervalv.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Math.dir/confidenceintervalv.cpp.s"
+	/usr/bin/g++-13 $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/liudmyla-rybak/Math/confidenceintervalv.cpp -o CMakeFiles/Math.dir/confidenceintervalv.cpp.s
+
 # Object files for target Math
 Math_OBJECTS = \
 "CMakeFiles/Math.dir/Math_autogen/mocs_compilation.cpp.o" \
@@ -166,7 +194,9 @@ Math_OBJECTS = \
 "CMakeFiles/Math.dir/mathematicalexpectation.cpp.o" \
 "CMakeFiles/Math.dir/csvreader.cpp.o" \
 "CMakeFiles/Math.dir/variance.cpp.o" \
-"CMakeFiles/Math.dir/standarddeviation.cpp.o"
+"CMakeFiles/Math.dir/standarddeviation.cpp.o" \
+"CMakeFiles/Math.dir/confidenceintervalme.cpp.o" \
+"CMakeFiles/Math.dir/confidenceintervalv.cpp.o"
 
 # External object files for target Math
 Math_EXTERNAL_OBJECTS =
@@ -177,10 +207,12 @@ Math: CMakeFiles/Math.dir/mathematicalexpectation.cpp.o
 Math: CMakeFiles/Math.dir/csvreader.cpp.o
 Math: CMakeFiles/Math.dir/variance.cpp.o
 Math: CMakeFiles/Math.dir/standarddeviation.cpp.o
+Math: CMakeFiles/Math.dir/confidenceintervalme.cpp.o
+Math: CMakeFiles/Math.dir/confidenceintervalv.cpp.o
 Math: CMakeFiles/Math.dir/build.make
 Math: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
 Math: CMakeFiles/Math.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/liudmyla-rybak/Math/build/Desktop-Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Linking CXX executable Math"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/liudmyla-rybak/Math/build/Desktop-Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable Math"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/Math.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

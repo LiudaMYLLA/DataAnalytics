@@ -6,6 +6,7 @@
 variance::variance() {}
 
 void variance::calculationV(const std::vector<double>& data){
+    this->sizeData = data.size();
     double sum = 0;
     for(int i = 0; i < data.size(); ++i){
         sum += std::pow(data[i] - this->am, 2);

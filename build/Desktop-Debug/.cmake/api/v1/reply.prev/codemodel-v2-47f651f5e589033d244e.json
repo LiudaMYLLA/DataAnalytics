@@ -7,7 +7,7 @@
 				{
 					"build" : ".",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-.-Debug-c8e459998bf45e1706b9.json",
+					"jsonFile" : "directory-.-Debug-a6b90371c6870d207b44.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.16"
@@ -44,7 +44,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "Math::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-Math-Debug-ad0ae2b48e0ac59f5886.json",
+					"jsonFile" : "target-Math-Debug-1536e8c1efebc4b6cb55.json",
 					"name" : "Math",
 					"projectIndex" : 0
 				},

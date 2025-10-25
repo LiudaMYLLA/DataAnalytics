@@ -4,6 +4,7 @@
 
 class standardDeviation : public variance
 {
+protected:
     double SD = 0;
 public:
     standardDeviation();

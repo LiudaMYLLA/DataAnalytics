@@ -19,6 +19,8 @@ add_executable(Math
   csvreader.h csvreader.cpp
   variance.h variance.cpp
   standarddeviation.h standarddeviation.cpp
+  confidenceintervalme.h confidenceintervalme.cpp
+  confidenceintervalv.h confidenceintervalv.cpp
 )
 target_link_libraries(Math Qt${QT_VERSION_MAJOR}::Core)
 

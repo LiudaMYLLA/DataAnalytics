@@ -2,6 +2,8 @@
 
 #include "csvreader.h"
 #include "standarddeviation.h"
+#include "confidenceintervalme.h"
+#include "confidenceintervalv.h"
 
 #include <vector>
 #include <iostream>
@@ -21,6 +23,19 @@ int main(int argc, char *argv[])
     sd.calculationME(data);
     sd.calculationV(data);
     sd.calculateSD();
+
+    //PR3:
+    confidenceIntervalME CIME;
+    CIME.calculationME(data);
+    CIME.calculationV(data);
+    CIME.calculateSD();
+    CIME.calculateCIME();
+
+    ConfidenceIntervalV CIV;
+    CIV.calculationME(data);
+    CIV.calculationV(data);
+    CIV.calculateSD();
+    CIV.calculateConfinenceIntervalV();
 
     return 0;
 }

@@ -3,6 +3,10 @@ Math_autogen/timestamp: \
 	/home/liudmyla-rybak/Math/build/Desktop-Debug/.qtc/package-manager/auto-setup.cmake \
 	/home/liudmyla-rybak/Math/build/Desktop-Debug/CMakeFiles/3.28.3/CMakeCXXCompiler.cmake \
 	/home/liudmyla-rybak/Math/build/Desktop-Debug/CMakeFiles/3.28.3/CMakeSystem.cmake \
+	/home/liudmyla-rybak/Math/confidenceintervalme.cpp \
+	/home/liudmyla-rybak/Math/confidenceintervalme.h \
+	/home/liudmyla-rybak/Math/confidenceintervalv.cpp \
+	/home/liudmyla-rybak/Math/confidenceintervalv.h \
 	/home/liudmyla-rybak/Math/csvreader.cpp \
 	/home/liudmyla-rybak/Math/csvreader.h \
 	/home/liudmyla-rybak/Math/main.cpp \

@@ -10,6 +10,8 @@ set(CMAKE_DEPENDS_LANGUAGES
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "" "Math_autogen/timestamp" "custom" "Math_autogen/deps"
   "/home/liudmyla-rybak/Math/build/Desktop-Debug/Math_autogen/mocs_compilation.cpp" "CMakeFiles/Math.dir/Math_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/Math.dir/Math_autogen/mocs_compilation.cpp.o.d"
+  "/home/liudmyla-rybak/Math/confidenceintervalme.cpp" "CMakeFiles/Math.dir/confidenceintervalme.cpp.o" "gcc" "CMakeFiles/Math.dir/confidenceintervalme.cpp.o.d"
+  "/home/liudmyla-rybak/Math/confidenceintervalv.cpp" "CMakeFiles/Math.dir/confidenceintervalv.cpp.o" "gcc" "CMakeFiles/Math.dir/confidenceintervalv.cpp.o.d"
   "/home/liudmyla-rybak/Math/csvreader.cpp" "CMakeFiles/Math.dir/csvreader.cpp.o" "gcc" "CMakeFiles/Math.dir/csvreader.cpp.o.d"
   "/home/liudmyla-rybak/Math/main.cpp" "CMakeFiles/Math.dir/main.cpp.o" "gcc" "CMakeFiles/Math.dir/main.cpp.o.d"
   "/home/liudmyla-rybak/Math/mathematicalexpectation.cpp" "CMakeFiles/Math.dir/mathematicalexpectation.cpp.o" "gcc" "CMakeFiles/Math.dir/mathematicalexpectation.cpp.o.d"
