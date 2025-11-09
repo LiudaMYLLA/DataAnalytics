@@ -323,4 +323,4 @@ CMakeFiles/Math.dir/main.cpp.o: /home/liudmyla-rybak/Math/main.cpp \
  /home/liudmyla-rybak/Math/mathematicalexpectation.h \
  /home/liudmyla-rybak/Math/confidenceintervalme.h \
  /home/liudmyla-rybak/Math/confidenceintervalv.h \
- /usr/include/c++/13/iostream
+ /home/liudmyla-rybak/Math/hypothesisest.h /usr/include/c++/13/iostream

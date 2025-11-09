@@ -10,6 +10,8 @@ protected:
 public:
     Mathematicalexpectation();
     void calculationME(const std::vector<double>& data);
+
+    double getAM();
 };
 
 #endif // MATHEMATICALEXPECTATION_H

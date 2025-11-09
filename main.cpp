@@ -4,6 +4,7 @@
 #include "standarddeviation.h"
 #include "confidenceintervalme.h"
 #include "confidenceintervalv.h"
+#include "hypothesisest.h"
 
 #include <vector>
 #include <iostream>
@@ -19,10 +20,10 @@ int main(int argc, char *argv[])
         std::cout << n << "\n";
     }
 
-    standardDeviation sd;
-    sd.calculationME(data);
-    sd.calculationV(data);
-    sd.calculateSD();
+    standardDeviation sd;    //using for pr4
+    sd.calculationME(data);  //using for pr4
+    sd.calculationV(data);   //using for pr4
+    sd.calculateSD();        //using for pr4
 
     //PR3:
     confidenceIntervalME CIME;
@@ -36,6 +37,19 @@ int main(int argc, char *argv[])
     CIV.calculationV(data);
     CIV.calculateSD();
     CIV.calculateConfinenceIntervalV();
+
+    //PR4:
+    csvReader r2("/home/liudmyla-rybak/Math/experiment_data2.csv");
+    std::vector<double> data2 = r2.loadFromCSV();
+
+    standardDeviation sd2;
+    sd2.calculationME(data2);
+    sd2.calculationV(data2);
+    sd2.calculateSD();
+
+    hypothesisest t(sd, sd2);
+    t.finalTest();
+
 
     return 0;
 }

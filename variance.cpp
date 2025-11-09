@@ -15,3 +15,11 @@ void variance::calculationV(const std::vector<double>& data){
     this->V = sum / N;
     std::cout << "Variance: " << this->V << "\n";
 }
+
+double variance::getV(){
+    return this->V;
+}
+
+int variance::getSizeData(){
+    return this->sizeData;
+}

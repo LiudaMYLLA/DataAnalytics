@@ -9,6 +9,8 @@ Math_autogen/timestamp: \
 	/home/liudmyla-rybak/Math/confidenceintervalv.h \
 	/home/liudmyla-rybak/Math/csvreader.cpp \
 	/home/liudmyla-rybak/Math/csvreader.h \
+	/home/liudmyla-rybak/Math/hypothesisest.cpp \
+	/home/liudmyla-rybak/Math/hypothesisest.h \
 	/home/liudmyla-rybak/Math/main.cpp \
 	/home/liudmyla-rybak/Math/mathematicalexpectation.cpp \
 	/home/liudmyla-rybak/Math/mathematicalexpectation.h \

@@ -13,6 +13,9 @@ protected:
 public:
     variance();
     void calculationV(const std::vector<double>& data);
+
+    double getV();
+    int getSizeData();
 };
 
 #endif // VARIANCE_H

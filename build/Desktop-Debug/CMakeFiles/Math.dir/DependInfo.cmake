@@ -13,6 +13,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/liudmyla-rybak/Math/confidenceintervalme.cpp" "CMakeFiles/Math.dir/confidenceintervalme.cpp.o" "gcc" "CMakeFiles/Math.dir/confidenceintervalme.cpp.o.d"
   "/home/liudmyla-rybak/Math/confidenceintervalv.cpp" "CMakeFiles/Math.dir/confidenceintervalv.cpp.o" "gcc" "CMakeFiles/Math.dir/confidenceintervalv.cpp.o.d"
   "/home/liudmyla-rybak/Math/csvreader.cpp" "CMakeFiles/Math.dir/csvreader.cpp.o" "gcc" "CMakeFiles/Math.dir/csvreader.cpp.o.d"
+  "/home/liudmyla-rybak/Math/hypothesisest.cpp" "CMakeFiles/Math.dir/hypothesisest.cpp.o" "gcc" "CMakeFiles/Math.dir/hypothesisest.cpp.o.d"
   "/home/liudmyla-rybak/Math/main.cpp" "CMakeFiles/Math.dir/main.cpp.o" "gcc" "CMakeFiles/Math.dir/main.cpp.o.d"
   "/home/liudmyla-rybak/Math/mathematicalexpectation.cpp" "CMakeFiles/Math.dir/mathematicalexpectation.cpp.o" "gcc" "CMakeFiles/Math.dir/mathematicalexpectation.cpp.o.d"
   "/home/liudmyla-rybak/Math/standarddeviation.cpp" "CMakeFiles/Math.dir/standarddeviation.cpp.o" "gcc" "CMakeFiles/Math.dir/standarddeviation.cpp.o.d"

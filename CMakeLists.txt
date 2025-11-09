@@ -21,6 +21,8 @@ add_executable(Math
   standarddeviation.h standarddeviation.cpp
   confidenceintervalme.h confidenceintervalme.cpp
   confidenceintervalv.h confidenceintervalv.cpp
+  experiment_data2.csv
+  hypothesisest.h hypothesisest.cpp
 )
 target_link_libraries(Math Qt${QT_VERSION_MAJOR}::Core)
 

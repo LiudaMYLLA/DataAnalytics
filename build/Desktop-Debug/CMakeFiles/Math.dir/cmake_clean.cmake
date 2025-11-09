@@ -10,6 +10,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/Math.dir/confidenceintervalv.cpp.o.d"
   "CMakeFiles/Math.dir/csvreader.cpp.o"
   "CMakeFiles/Math.dir/csvreader.cpp.o.d"
+  "CMakeFiles/Math.dir/hypothesisest.cpp.o"
+  "CMakeFiles/Math.dir/hypothesisest.cpp.o.d"
   "CMakeFiles/Math.dir/main.cpp.o"
   "CMakeFiles/Math.dir/main.cpp.o.d"
   "CMakeFiles/Math.dir/mathematicalexpectation.cpp.o"

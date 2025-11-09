@@ -13,3 +13,7 @@ void Mathematicalexpectation::calculationME(const std::vector<double>& data){
     this->am = sum/size;
     std::cout << "Result: " << this->am << "\n";
 }
+
+double Mathematicalexpectation::getAM(){
+    return this->am;
+}

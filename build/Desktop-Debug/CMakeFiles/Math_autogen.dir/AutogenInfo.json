@@ -132,6 +132,12 @@
 			null
 		],
 		[
+			"/home/liudmyla-rybak/Math/hypothesisest.h",
+			"MU",
+			"EWIEGA46WW/moc_hypothesisest.cpp",
+			null
+		],
+		[
 			"/home/liudmyla-rybak/Math/mathematicalexpectation.h",
 			"MU",
 			"EWIEGA46WW/moc_mathematicalexpectation.cpp",
@@ -209,6 +215,7 @@
 		[ "/home/liudmyla-rybak/Math/confidenceintervalme.cpp", "MU", null ],
 		[ "/home/liudmyla-rybak/Math/confidenceintervalv.cpp", "MU", null ],
 		[ "/home/liudmyla-rybak/Math/csvreader.cpp", "MU", null ],
+		[ "/home/liudmyla-rybak/Math/hypothesisest.cpp", "MU", null ],
 		[ "/home/liudmyla-rybak/Math/main.cpp", "MU", null ],
 		[ "/home/liudmyla-rybak/Math/mathematicalexpectation.cpp", "MU", null ],
 		[ "/home/liudmyla-rybak/Math/standarddeviation.cpp", "MU", null ],
